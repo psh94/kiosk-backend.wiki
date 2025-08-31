@@ -30,16 +30,16 @@ create table orders (
 		on delete cascade
 )
 
-create table orderItems (
+create table orderItem (
 	id bigint generated always as identity primary key,
 	quantity int not null,
 	menu_id bigint not null,
 	order_id bigint not null,
-	constraint fk_order_items_order
+	constraint fk_order_item_order
 		foreign key (order_id)
 		references orders (id)
 		on delete cascade,
-	constraint fk_order_items_menu
+	constraint fk_order_item_menu
 		foreign key (menu_id)
 		references menu (id)
 		on delete cascade
