@@ -13,6 +13,7 @@ create table menu (
 	id bigint generated always as identity primary key,
 	name varchar(255) not null,
 	price bigint not null,
+	description varchar(255),
 	category_id bigint not null,
 	constraint fk_menu_category
 		foreign key (category_id)
