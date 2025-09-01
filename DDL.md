@@ -31,7 +31,7 @@ create table orders (
 		on delete cascade
 )
 
-create table orderItem (
+create table order_item (
 	id bigint generated always as identity primary key,
 	quantity int not null,
 	menu_id bigint not null,
